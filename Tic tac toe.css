@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: whitesmoke;
+}
+
+header{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    width: 100vw;
+    height: 60px;
+    font-size: clamp(35px, 5vw, 40px);
+    font-weight: 500;
+}
+
+.message{
+    height: 100vh;
+    width: 100vw;
+    font-size: clamp(1.875rem, 5vw, 2.375rem);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.new-btn{
+    background-color: black;
+    color: #fff;
+    border: none;
+    font-size: clamp(13.35px, 5vw, 16px);
+    padding: 6px;
+    border-radius: 12px;
+    margin-top: 5px;
+    width: 100px;
+    height: 40px;
+}
+
+.hide{
+    display: none;
+}
+
+.tic-tac-game{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.main-container{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.box{
+    background-color: wheat;
+    width: 200px;
+    height: 200px;
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.25);
+}
+
+.reset{
+    width: 100px;
+    height: 40px;
+    font-size: clamp(13.35px, 5vw, 16px);
+    padding: 6px;
+    border-radius: 12px;
+    background-color: black;
+    color: #fff;
+    border: none;
+    margin-top: 30px;
+}
+
+.game-title{
+    margin: 15px 0;
+    color: rgb(19, 18, 18);
+    font-size: clamp(25px, 5vw, 30px);
+    font-weight: 600;
+}
+
+.btn-game{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.player-info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    background-color: #fff;
+    border-radius: 62.4375rem;
+    margin-top: 30px;
+    padding: 5px 12px;
+}
+
+.player-turn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    font-size: clamp(13.35px, 5vw, 16px);
+    font-weight: 500;
+}
+
+.player-dot {
+    display: inline-block;
+    height: 10px;
+    width: 10px;
+    min-width: 10px;
+    border-radius: 50%;
+    background-color: green;
+    flex-shrink: 0;
+}
+
+.hide_sec{
+    display: none;
+}
